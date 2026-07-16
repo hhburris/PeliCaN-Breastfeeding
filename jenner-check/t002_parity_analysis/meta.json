@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_parity_analysis",
+  "source_file": "PeliCaN_breastfeeding_data_clean_20251107.sas",
+  "source_blob_sha": "c922ee0714818eb6f8146ffdfa508075d534ef88",
+  "source_commit": "19a60348d6ccf1ba8239ca7a5abe315a40c9c7af",
+  "notes": "Tail section of the data-clean script (lines ~330-349, the '10/30/25 reviewer feedback' addendum comparing parity as a continuous variable by randomization group) kept verbatim: PROC UNIVARIATE, PROC TTEST, PROC NPAR1WAY (Wilcoxon, exact), and a second PROC UNIVARIATE with CLASS. Substituted the upstream pelican_bf6 dataset (built earlier in the same script from several merged REDCap CSV exports) for a small inline datalines mock carrying just sr_parity and randomization_group. All four PROC steps ran and produced real statistics (moments, t-test, Wilcoxon/Kruskal-Wallis, per-group univariate)."
+}

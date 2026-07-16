@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-16T06:49:42.254935+00:00",
+  "_captured_run_id": "r_0f144e2c2b6f402490f6d18b59e8dbd9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC TTEST data=pelican_bf6",
+    "NOTE: PROC NPAR1WAY data=pelican_bf6"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
