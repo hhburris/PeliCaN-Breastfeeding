@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_race_edu_categorization",
+  "source_file": "PeliCaN_breastfeeding_data_clean_20251107.sas",
+  "source_blob_sha": "c922ee0714818eb6f8146ffdfa508075d534ef88",
+  "source_commit": "19a60348d6ccf1ba8239ca7a5abe315a40c9c7af",
+  "notes": "The 'Cleaning variables from REDCap format to Table 1 format' DATA step block (lines ~130-183): derives race_cat, edu_cat, partner, multiple, primiparous, prior_ptb, cesarean, male_infant, galt29, and age from raw REDCap checkbox/coded fields, kept verbatim. Substituted the upstream Pcl5_demo3 dataset (assembled earlier from several merged REDCap CSV/Excel imports) for a small inline datalines mock carrying the raw fields this block reads (demo_ethn___1-7, hispanic_ethni, demo_highest_grade_level, demo_relat_stat, gen_info_infant_quantity, sr_parity, sr_num_pptb, birthmode_max, infant_sex_max, ga_calc, infantdob, matdob). Added a trailing PROC PRINT to surface the derived columns. Mock date literals require an explicit date9. input informat (not just an output FORMAT) to parse correctly -- a bug in this bundle's own mock data during self-check, not in the target script or in Jenner; fixed before shipping."
+}

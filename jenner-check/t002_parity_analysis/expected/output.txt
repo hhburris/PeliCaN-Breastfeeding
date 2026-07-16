@@ -1,0 +1,235 @@
+                                                The UNIVARIATE Procedure
+                                                  Variable:  sr_parity
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                        1.200000    Sum Observations           24.000000
+Std Deviation               1.196486    Variance                    1.431579
+Skewness                    0.803005    Kurtosis                   -0.062843
+Uncorrected SS             56.000000    Corrected SS               27.200000
+Coeff Variation            99.707174    Std Error Mean              0.267542
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.200000  Std Deviation  1.196486
+Median    1.000000  Variance       1.431579
+Mode      0.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      2.000000
+90%         3.000000
+95%         3.500000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     3.000000
+Value     0.000000  Value     3.000000
+Value     0.000000  Value     4.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         4.48527001  0.00025352
+Sign                      6.5  0.000244141
+Signed Rank                91  0.001473911
+
+                    The TTEST Procedure                    
+                   Variable:  sr_parity                    
+
+randomization_group         N      Mean   Std Dev   Std Err
+-------------------  --------  --------  --------  --------
+1                          10    1.4000    1.5055    0.4761
+2                          10    1.0000    0.8165    0.2582
+Diff (1-2)                       0.4000                    
+
+randomization_group  Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-------------------  -------------  --------  -------------  ----------------  --------  ----------------
+1                           0.3230    1.4000         2.4770            1.0356    1.5055            2.7485
+2                           0.4159    1.0000         1.5841            0.5616    0.8165            1.4906
+Diff (1-2)                 -0.7379    0.4000         1.5379            0.9151    1.2111            1.7909
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            18      0.74    0.4697
+Satterthwaite  Unequal        13.9      0.74    0.4725
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      3.40    0.0827
+
+                                   The NPAR1WAY Procedure                                    
+                     Wilcoxon Scores (Rank Sums) for Variable sr_parity                      
+
+randomization_group         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+-------------------  --------  -------------  -----------------  ----------------  ----------
+1                          10       109.5000           105.0000           12.7100     10.9500
+2                          10       100.5000           105.0000           12.7100     10.0500
+
+      Kruskal-Wallis Test      
+
+Statistic                 Value
+---------------------  --------
+Chi-Square               0.1253
+DF                            1
+Pr > Chi-Square          0.7233
+P Value                  0.7233
+Exact Pr > Chi-Square    0.7447
+Exact P Value            0.7447
+
+         Wilcoxon Two-Sample Test         
+
+Statistic                            Value
+--------------------------------  --------
+S                                 109.5000
+Expected Under H0                 105.0000
+Std Dev Under H0                   12.7114
+Z                                   0.3540
+Two-Sided Pr > |Z|                  0.7233
+P Value                             0.7233
+Exact One-Sided Pr >= S             0.3720
+Exact One-Sided Pr <= S             0.6390
+Exact Two-Sided Pr >= |S - Mean|    0.7450
+
+                        randomization_group=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  sr_parity
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        1.400000    Sum Observations           14.000000
+Std Deviation               1.505545    Variance                    2.266667
+Skewness                    0.605604    Kurtosis                   -1.180796
+Uncorrected SS             40.000000    Corrected SS               20.400000
+Coeff Variation           107.538950    Std Error Mean              0.476095
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.400000  Std Deviation  1.505545
+Median    1.000000  Variance       2.266667
+Mode      0.000000  Range          4.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      3.000000
+90%         3.500000
+95%         4.000000
+99%         4.000000
+100% Max    4.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.000000  Value     1.000000
+Value     0.000000  Value     2.000000
+Value     0.000000  Value     3.000000
+Value     0.000000  Value     3.000000
+Value     1.000000  Value     4.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         2.940588176  0.016470979
+Sign                        3   0.03125
+Signed Rank                21  0.027707754
+
+
+                        randomization_group=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  sr_parity
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        1.000000    Sum Observations           10.000000
+Std Deviation               0.816497    Variance                    0.666667
+Skewness                    0.000000    Kurtosis                   -1.392857
+Uncorrected SS             16.000000    Corrected SS                6.000000
+Coeff Variation            81.649658    Std Error Mean              0.258199
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.000000  Std Deviation  0.816497
+Median    1.000000  Variance       0.666667
+Mode      1.000000  Range          2.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      2.000000
+90%         2.000000
+95%         2.000000
+99%         2.000000
+100% Max    2.000000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     0.000000  Value     1.000000
+Value     0.000000  Value     1.000000
+Value     0.000000  Value     2.000000
+Value     1.000000  Value     2.000000
+Value     1.000000  Value     2.000000
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         3.872983346  0.003771558
+Sign                      3.5  0.015625
+Signed Rank                28  0.017960449
+

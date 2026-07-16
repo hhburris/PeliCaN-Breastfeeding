@@ -1,0 +1,102 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         bf_6mo
+Distribution            binomial
+Link Function                log
+Number of Observations        20
+
+   Analysis of Maximum Likelihood Parameter Estimates    
+
+Parameter     Estimate  Std Error  Chi-Square  Pr > ChiSq
+------------  --------  ---------  ----------  ----------
+(Intercept)    -0.4055     0.2357      2.9592      0.0854
+intervention   -0.2007     0.3624      0.3067      0.5797
+
+Criteria for Assessing Goodness of Fit
+
+Criterion          Value
+--------------  --------
+Deviance         26.6155
+Log Likelihood  -13.3077
+AIC              30.6155
+BIC              32.6069
+
+                               Contrast Estimate Results                               
+
+Label         Estimate  Std Error  Chi-Square  Pr > ChiSq  Exp(Est)     Lower     Upper
+------------  --------  ---------  ----------  ----------  --------  --------  --------
+Intervention   -0.2007     0.3624      0.3067      0.5797    0.8182    0.4022    1.6646
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         bf_6mo
+Distribution            binomial
+Link Function                log
+Number of Observations        20
+
+   Analysis of Maximum Likelihood Parameter Estimates    
+
+Parameter     Estimate  Std Error  Chi-Square  Pr > ChiSq
+------------  --------  ---------  ----------  ----------
+(Intercept)    -0.1976     0.1864      1.1233      0.2892
+intervention   -0.0588     0.3074      0.0366      0.8484
+primiparous    -0.6804     0.4314      2.4876      0.1147
+
+Criteria for Assessing Goodness of Fit
+
+Criterion          Value
+--------------  --------
+Deviance         23.4294
+Log Likelihood  -11.7147
+AIC              29.4294
+BIC              32.4166
+
+                               Contrast Estimate Results                               
+
+Label         Estimate  Std Error  Chi-Square  Pr > ChiSq  Exp(Est)     Lower     Upper
+------------  --------  ---------  ----------  ----------  --------  --------  --------
+Intervention   -0.0588     0.3074      0.0366      0.8484    0.9429    0.5162    1.7223
+Nulliparous    -0.6804     0.4314      2.4876      0.1147    0.5064    0.2174    1.1796
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         bf_6mo
+Distribution            binomial
+Link Function                log
+Number of Observations        20
+
+   Analysis of Maximum Likelihood Parameter Estimates    
+
+Parameter     Estimate  Std Error  Chi-Square  Pr > ChiSq
+------------  --------  ---------  ----------  ----------
+Intercept       0.0000     0.0000      0.0000      1.0000
+intervention    0.0000     0.0000      0.0000      1.0000
+age_bfs_days    0.0000     0.0000      0.0000      1.0000
+
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable         bf_6mo
+Distribution            binomial
+Link Function                log
+Number of Observations        20
+
+   Analysis of Maximum Likelihood Parameter Estimates    
+
+Parameter     Estimate  Std Error  Chi-Square  Pr > ChiSq
+------------  --------  ---------  ----------  ----------
+Intercept       0.0000     0.0000      0.0000      1.0000
+intervention    0.0000     0.0000      0.0000      1.0000
+primiparous     0.0000     0.0000      0.0000      1.0000
+age_bfs_days    0.0000     0.0000      0.0000      1.0000

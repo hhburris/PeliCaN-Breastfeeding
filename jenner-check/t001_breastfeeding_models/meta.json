@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_breastfeeding_models",
+  "source_file": "PeliCaN_breastfeeding_models_20251107.sas",
+  "source_blob_sha": "c87a2e5869514d517bb2a7f3ac674ea1338833e9",
+  "source_commit": "19a60348d6ccf1ba8239ca7a5abe315a40c9c7af",
+  "notes": "Full analysis script (M0/M1a/M1b/M2 PROC GENMOD binomial log-link models with ESTIMATE statements) kept verbatim. Substituted the libname peli_bf 'W:\\Pelican\\Breastfeeding\\Data' + upstream dataset read for a small inline datalines mock dataset carrying the six columns this script actually consumes (studyid, race_cat, randomization_group, age_bfs_days, bf_6mo, primiparous). All four GENMOD models fit successfully against the 20-row mock cohort and produced real parameter/contrast estimates."
+}

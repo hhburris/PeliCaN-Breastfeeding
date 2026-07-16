@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-07-16T06:49:42.254935+00:00",
+  "_captured_run_id": "r_006304d59f7745ab94f254675f1cdbb3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA Pcl5_demo4",
+    "NOTE: Wrote Pcl5_demo4 (10 rows, 29 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

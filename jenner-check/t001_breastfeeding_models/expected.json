@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-16T06:49:42.254935+00:00",
+  "_captured_run_id": "r_b5315f2ca0444dfe8958acf2bdad8ce6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC GENMOD data=analysis",
+    "NOTE: Response Variable: BF_6MO",
+    "NOTE: Distribution: BINOMIAL",
+    "NOTE:   Model fitted successfully with 20 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
